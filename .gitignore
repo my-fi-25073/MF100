@@ -41,3 +41,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# KiCad fabrication output
+production/
+
+# Firmware binaries
+*.[bB][iI][nN]
