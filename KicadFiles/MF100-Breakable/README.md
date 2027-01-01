@@ -4,7 +4,7 @@
 
 [![MF100-Breakable layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/multi-layout.png)](../../layouts/MF100-Breakable/multi-layout.json)
 
-One board, four sizes. Keep it whole, or snap it down one block at a time from full size to 60%. On the front, the upright of the second **b** is the numpad break line and the upright of the **k** is the navigation block break line. The first **b** and the **k** also cross the F row break line.
+One board, four sizes. Keep it whole, or snap it down one block at a time from full size to 60%. On the front, **breakable** is drawn as a neon sign in double lines. The slots and their white borders form two of its uprights: the **k** is the navigation block break line, and the second **b** is the numpad break line. The first **b** and the **k** also cross the F row break line.
 
 ## Four sizes
 
@@ -36,4 +36,4 @@ The MCU, the Reset and Boot buttons, and the Caps Lock LED stay on the 60% block
 
 ## Render
 
-![MF100-Breakable PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/images/MF100-Breakable-render.png)
+![MF100-Breakable PCB, front, back and angled views](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@1822f0e14980fcbbaeaa8ca4af6dd487452570de/images/MF100-Breakable-render.png)
