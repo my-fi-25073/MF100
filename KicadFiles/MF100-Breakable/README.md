@@ -2,7 +2,7 @@
 
 ## [Layout](../../layouts/MF100-Breakable/README.md)
 
-[![MF100-Breakable layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/multi-layout.png)](../../layouts/MF100-Breakable/multi-layout.json)
+[![MF100-Breakable layout options](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@f5232a5b38fb3bb510dd9b7506322fdff90b16cf/layouts/MF100-Breakable/multi-layout.png)](../../layouts/MF100-Breakable/multi-layout.json)
 
 One board, four sizes. Keep it whole, or snap it down one block at a time from full size to 60%. On the front, **breakable** is drawn as a neon sign in double lines. The slots and their white borders form two of its uprights: the **k** is the navigation block break line, and the second **b** is the numpad break line. The first **b** and the **k** also cross the F row break line.
 

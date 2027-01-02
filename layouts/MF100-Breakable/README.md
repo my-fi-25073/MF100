@@ -8,13 +8,13 @@ One board, four sizes. Each file below is the default layout for one size: 2U Ba
 
 Choose the other options under **Layouts** in VIA: ISO Enter, stepped Caps Lock, 7U spacebar, and split Backspace, Shifts and numpad +, Enter and 0. VIA always draws the full board, so ignore the keys you snapped off.
 
-Keys marked **LED** have an indicator: Esc, Scroll Lock, Num Lock and Caps Lock.
+In the individual KLE JSON files, **LED** marks the indicator positions for Esc, Scroll Lock, Num Lock and Caps Lock.
 
-[Multi-Layout PNG](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/multi-layout.png) · [KLE JSON](multi-layout.json)
+[Multi-Layout PNG](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@f5232a5b38fb3bb510dd9b7506322fdff90b16cf/layouts/MF100-Breakable/multi-layout.png) · [KLE JSON](multi-layout.json)
 
-| No. | Size | Snapped off | Default keys | All options | PNG | KLE |
-| ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | Full size | Nothing | 108 | 107 to 114 | [View](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/001.png) | [JSON](001.json) |
-| 2 | TKL | Numpad | 87 | 86 to 90 | [View](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/002.png) | [JSON](002.json) |
-| 3 | TKL without F row | Numpad, F row | 71 | 70 to 74 | [View](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/003.png) | [JSON](003.json) |
-| 4 | 60% | Numpad, F row, navigation block | 61 | 60 to 64 | [View](https://cdn.jsdelivr.net/gh/my-fi-25073/MF100@fc6ba55ed7e33b508f4f6dce0a55b9312a5a134a/layouts/MF100-Breakable/004.png) | [JSON](004.json) |
+| No. | Size | Snapped off | Default keys | All options | KLE |
+| ---: | --- | --- | ---: | ---: | --- |
+| 1 | Full size | Nothing | 108 | 107 to 114 | [JSON](001.json) |
+| 2 | TKL | Numpad | 87 | 86 to 90 | [JSON](002.json) |
+| 3 | TKL without F row | Numpad, F row | 71 | 70 to 74 | [JSON](003.json) |
+| 4 | 60% | Numpad, F row, navigation block | 61 | 60 to 64 | [JSON](004.json) |
